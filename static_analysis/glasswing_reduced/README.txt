@@ -1,5 +1,5 @@
 GlassWing (ASE 2025) on the 14 benchmark apps - REDUCED MODE
-Run 6 December 2026, ~02:30, in Claude's Linux workspace (Ubuntu 24.04, OpenJDK 21), not on the laptop.
+Run 6 December 2026, ~02:30, on a separate Linux machine (Ubuntu 24.04, OpenJDK 21), not on the laptop.
 
 Why reduced: GlassWing's coreir_processor (converts Blutter output into "CoreIR" Dart code for the analysis)
 is published only as a macOS arm64 (Apple chip) binary. Without its output, GlassWing exits.
