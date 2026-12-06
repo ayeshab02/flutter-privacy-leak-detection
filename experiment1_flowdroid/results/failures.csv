@@ -1,0 +1,164 @@
+apk,group,package,status,termination_state,apk_mb,dex_mb,runtime_sec,error_line
+019AF0C09A4D75DB04AA46E6D8BE1E94BE0BB6F9FA6F2AC3808DD270AE3E9F55,flutter,com.redlamp.handigo.pranaresortnandana,timeout,,20.21,13.72,903.3,java.lang.InterruptedException
+0247F21933F45039D2855DBC04FFA91C614B8B76E795DBF00E4B77A83A4D92CA,flutter,com.vsc.aivideo.generator,crash,,83.21,14.98,196.7,The data flow analysis has failed. Error message: An error occurred while processing <J7.b: int hashCode()> in callgraph
+02D69C58154D145FE9227431D3072F6C56985DE0BBB3ADC66165294B04919154,flutter,com.tahseenalnfsdoha.app,timeout,,24.55,7.25,903.6,java.lang.InterruptedException
+0491D7461C3780D45226DA2B1EA5BEC9C00DF9DCFFF23DFD5B7929BE6CB50FC6,flutter,pl.loyaltyclub.galeriamm,timeout,,15.19,5.78,903.5,java.lang.InterruptedException
+0496F933E77493B9F8CC8A68A0F9735A52A1FD45FC4CA463FE7FC8BC067EEA0E,flutter,com.arafah.app333840119,crash,,15.82,15.27,246.9,[FlowDroid Timeout Watcher] INFO soot.jimple.infoflow.memory.FlowDroidTimeoutWatcher - FlowDroid timeout watcher terminated
+07341EA093D1E9F27BE5F905276F8F5E05F7596811DD5B997DF6B794E604F892,flutter,com.firstfinancialfcu.firstfinancialfcu,crash,,27.5,19.57,117.5,"The data flow analysis has failed. Error message: An error occurred while processing <com.urbanairship.push.a: java.util.Map b(android.content.Context,android.content.res.XmlResourceParser)> in callgr"
+07A8DB37DBB49931D88E242EB51FE57A00EC309BC97446E8392D941D12BA2F6A,flutter,top.onthego.user_app,crash,,24.11,8.88,129.8,[main] INFO soot.jimple.infoflow.android.SetupApplication - Constructing the callgraph...
+09E1C5E1FB6DAC7949626E283FA5DCF4391308D0A9C217BF6ACE8584A8482B99,flutter,com.ephsar.app,crash,,46.84,7.8,49.2,[main] INFO soot.jimple.infoflow.android.SetupApplication - Constructing the callgraph...
+0D2761340CD6C099D3174896D871FD6BBF45F3C1D3DB95E9F48A940CA9C749F7,flutter,com.DJJagamata.JagahatiNEW,no_result,,83.1,7.74,3.0,[NoStrictFlowDroid] ARSCFileParser.STRICT_MODE = false
+0DEE7114EE3A30253B76A3CCB6525C42B0FC817621FDFA1ABD3B2644906310F7,flutter,com.ikontechnologies.toyotawoodbridge.connect,timeout,,29.27,6.14,939.6,java.lang.InterruptedException
+0F4F96C36E3FDB4080E35FB4148A667E1D2EEF50DC17BC11A586E710F329C63B,flutter,pl.loyaltyclub.demo,timeout,,15.2,5.78,902.8,java.lang.InterruptedException
+113CDC2D31C05D56ABA70F8049A98F882C3EEDE5B02C9EF018BF3A00B87836F9,flutter,global.fujn,timeout,,50.09,13.83,904.3,java.lang.InterruptedException
+12BC2F59927ED9C296DE822DC3CF65F141624C40771787D23A09FB01933A55C6,flutter,com.andromo.dev605364.app635136,timeout,,20.01,5.55,903.0,java.lang.InterruptedException
+1349304C00B67BE00955F03FB3DE6621E46BF924A902A325ECA1340040036A5A,flutter,com.vidiolo.app,timeout,,23.15,12.23,903.6,java.lang.InterruptedException
+14737ABFD67622A214B48C7A6C53F41ADAC70941E8DB82ECCE5C5E0761EE725F,flutter,com.jts.im,timeout,,17.84,16.99,903.2,java.lang.InterruptedException
+15F5629095E275F81BF7090C1B55A08E2BC8B30243A70C7E1EA794FE38C80AC8,flutter,com.ivtech.yuvt,timeout,,49.65,4.73,938.2,java.lang.InterruptedException
+1C698C101EAD033654A269E2F176E8ACB57AC01CD6A73F919AA3C338B17033B9,flutter,com.app.vclassesapp.ebook,timeout,,42.47,8.09,902.9,java.lang.InterruptedException
+1DE1213D5BAACCB91AD9F7DDAA07CB7845842777E16F575AAE0AB4675E1E3F1D,flutter,com.ai.joyhub,timeout,,30.29,23.88,903.0,java.lang.InterruptedException
+1E063F3C6176CCF0F944C59185BC8E7BDC6765BF009C598CCDF20D7475C55892,flutter,com.event.msil,timeout,,19.36,14.24,901.3,java.lang.InterruptedException
+20B9C585E3522E18ADC2F88C44689BD09126993624940F00DCEF1D20DC6FB24E,flutter,com.mrcanto.bigodinho,timeout,,73.62,6.15,906.1,java.lang.InterruptedException
+213D6F1CD4C562C9A710283A4EC3DFBCCC4A746B787FB328FC59B9FABCCF7A62,flutter,com.osmomobile.app58879805,timeout,,15.11,14.53,902.4,java.lang.InterruptedException
+21442C956745B677A771104DBE660A0AC13F582CCED38B12FCC7283C9C06FE08,flutter,com.ifen.capitoxpert,crash,,17.32,11.13,82.9,The data flow analysis has failed. Error message: An error occurred while processing <com.revenuecat.purchases.google.BillingWrapper$onBillingSetupFinished$lambda$34$$inlined$log$1: java.lang.String i
+214CE9490ADE458ED8EC96679018777BE9A97FCB0592F9DD79A0DD54041D9119,flutter,com.maczfit.app2,timeout,,30.34,10.52,902.4,java.lang.InterruptedException
+2231A625A6CBDD4F96F93808ADCA1D46959873CEECB3967AA7DDE852E248A78A,flutter,jp.xdomain.php.zero2onemys.qrcodeshare,timeout,,17.42,13.97,901.9,java.lang.InterruptedException
+2344BAFA684FFBD0A5996C793939C0B68707FC5B5CCBA62BE966C4C08A2B4D74,flutter,dk.gyldendal.highlight,timeout,,58.27,3.89,903.8,java.lang.InterruptedException
+2346B7DBAE03697385EC3998B62E06D31E2D19177392CC6C3A2C3E29F917E378,flutter,de.alex_fischer_duesseldorf.app,timeout,,16.69,15.67,901.9,java.lang.InterruptedException
+249C97AF7C954D8531E239823A07777FB55BD743BB0BF11B6F266FACC4C27DD9,flutter,dev.amatisse.zeno,crash,,16.91,12.21,72.5,The data flow analysis has failed. Error message: An error occurred while processing <com.revenuecat.purchases.google.BillingWrapper$onBillingSetupFinished$lambda$34$$inlined$log$1: java.lang.String i
+2665352E02E23A4353375B65B66E86485F93093768E2C4713231EE8638E45516,flutter,com.andromo.dev623844.app664004,timeout,,18.98,6.85,902.8,java.lang.InterruptedException
+2AFA54E425E2C41AE09A5B8CA656B107BD07C365BD060645A33ABE3AA9621A11,flutter,il.co.myshop.shonkshawar,crash,,33.46,17.12,60.4,"The data flow analysis has failed. Error message: An error occurred while processing <t9.b: void <init>(java.util.Map,java.util.Map)> in callgraph"
+2C1883F70B7728CC0E89FC3B7094AB0E273C3151FF2CB36346C22485A8CA8B34,flutter,nz.govt.mbie.eta,timeout,,16.91,6.81,12966.5,java.lang.InterruptedException
+2EEBC802AEA985778822171892B25B45AD2E152A6401744EBEC8C250F1AA2323,flutter,com.dlifes.dlifesuser,timeout,,18.06,5.83,12528.6,[FlowDroid Timeout Watcher] INFO soot.jimple.infoflow.memory.FlowDroidTimeoutWatcher - FlowDroid timeout watcher terminated
+2F0EF283D78DC737061C5822CED53798951A14D63352DC9922B3197345B42C79,flutter,com.newandromo.dev1495132.app2729689,crash,,19.54,12.01,64.8,[main] INFO soot.jimple.infoflow.android.SetupApplication - Constructing the callgraph...
+2FA68801618CE4F2310D483E1A78C50BB97BCDCEE1470A15B71FAF62A0A1ADBC,flutter,com.myfittool.myfittool_app,crash,,24.52,15.19,61.4,[main] INFO soot.jimple.infoflow.android.SetupApplication - Constructing the callgraph...
+2FB5EBB010B3422859006F0D80F66D45EAFD0DA70559D3D42BB47685D62E658C,flutter,com.tatspace,no_result,,29.49,7.19,3.0,(empty log)
+300525DB236B9CCAD14B4155A697BF915DC464A9E397A2E7BBBADF9B1BFBC58E,flutter,id.sekolahku.mobilewalimurid,crash,,33.23,4.79,6.0,[main] INFO soot.jimple.infoflow.android.SetupApplication - Constructing the callgraph...
+36514901A1E5328306C26D63F4EB077B5C1511EF9F9E2ED4F551A530F1EAA74E,flutter,il.co.myshop.burgerpl8,crash,,34.55,17.12,87.1,"The data flow analysis has failed. Error message: An error occurred while processing <t9.b: void <init>(java.util.Map,java.util.Map)> in callgraph"
+3802E38FBCA07512D65B7651377A5643C9073D4D0AB936DFAE0F2AC1140519EE,flutter,com.centuryfcu.centuryfcu,crash,,44.69,33.41,387.3,"The data flow analysis has failed. Error message: An error occurred while processing <com.ondotsystems.mcs.database.CardAccountMappingProvider: int update(android.net.Uri,android.content.ContentValues"
+39169E81DC3149291775AF9B444FE2F7001F10B137064536D5D93B4B9031AB6E,flutter,peripage.a4.printer.guide,timeout,,15.38,15.35,903.0,java.lang.InterruptedException
+3A20B30ECE0BA2D2B55E5E22884E552D997635531212F4A42A7F58D415D6F4A5,flutter,il.co.ricco,timeout,,17.88,13.15,906.8,java.lang.InterruptedException
+3A763A32681B058586617F91689302DAAC99DB031BE02442906A8ED056566814,flutter,com.bahadirarslan.mylog,timeout,,21.31,6.68,905.3,java.lang.InterruptedException
+3B21AB230433C18B8E06B7E017ADAD0511DC77BF2E4F4B4506B25667DF497588,flutter,user.mshop.mate,timeout,,29.72,16.26,904.2,java.lang.InterruptedException
+401946B3F9042842BC9BD9A9937E6A4F85D8F616F5DB9191C6EDEA51EF0D30F2,flutter,com.sparcmr.sparcmr,timeout,,61.04,6.7,903.8,java.lang.InterruptedException
+407AFFDE2E32B158459F30209E2BFF3CE86323183D4D2B7D78D902007AFA8E42,flutter,com.milylog.app,crash,,33.29,7.78,315.5,The data flow analysis has failed. Error message: Unexpected type [0..1] (Integer1Type)
+437C43A672255C2BF5BA2296D1798CCBDD4FABBF255BB2BC0EBDF5B051C8E8F5,flutter,com.app.hmde,timeout,,29.24,18.39,903.5,java.lang.InterruptedException
+46E059B9542F7C163C00BEF793BD1125909F550F4D6934E9836B8268D8CFFFFB,flutter,com.makeshop.powerapp.flexpower,timeout,,17.11,10.66,902.4,java.lang.InterruptedException
+4785A0A0EAECB67A742AB1B7340F9E469E96A345023887E78568E51324CFA1E6,flutter,com.andromo.dev654764.app1050478,timeout,,25.97,6.63,904.6,java.lang.InterruptedException
+478B0FB15203ED3F7E457B0FF068BA3B2B39EA9AD2513283C3DF8E6425522F27,flutter,com.dangdut.klasikdj.populer,timeout,,56.29,7.22,901.3,java.lang.InterruptedException
+4820AC1DDD247E4C8A136A165C5F7A62050632FE62194F77D214C93EAA547D08,flutter,com.mustartevchargerguide.app84627610190,timeout,,16.37,14.53,903.3,java.lang.InterruptedException
+4850E0E6AA52039ED61E9468D81496BA8B2FA9EB06417316468F358CD13B5ED1,flutter,com.nurbuat.ratibulatthos,timeout,,55.77,14.05,903.5,java.lang.InterruptedException
+4C182885ED1F2645877D2C175DF5E935B32DD5C87D8E47CB651DCF5479A0944E,flutter,com.azwstudios.theholybible.asv,timeout,,32.06,14.28,903.3,java.lang.InterruptedException
+4D5401A34D3677855D45B7657D799ED0AACA5BB30B977D7A68F6C5E0CAA36293,flutter,com.elapp.anne,timeout,,48.24,33.25,901.6,[FlowDroid Timeout Watcher] INFO soot.jimple.infoflow.memory.FlowDroidTimeoutWatcher - FlowDroid timeout watcher terminated
+50CEE8305CC96B7352E8B0FF1896DA7E6CA919BD2B291C59C6C4A53CDC409420,flutter,com.ontraio.international.school.ois_app,timeout,,21.62,12.74,903.6,java.lang.InterruptedException
+53900860EC29E9DC7C5F06E9207CB4CCC1BB50DFC81FB791BD3122AFBAE24318,flutter,com.hitchafrica.DriverApp,timeout,,21.99,10.98,902.0,java.lang.InterruptedException
+5434503988F2BFE915193336A7724D1C1B8F094069FA01D45CEDED5D3218989B,flutter,com.tangent.podcast,timeout,,27.92,7.76,901.9,java.lang.InterruptedException
+54CF54CC0CEEE31757722836905BD2BF00394E92C88E0636D2DC4D87284E63D9,flutter,com.direct_pay.owomi,timeout,,21.44,11.55,902.9,java.lang.InterruptedException
+54E847F4A2A37DEDB765C75088702D8A4856D0F6A67F8F4E243679805FBB4C0F,flutter,com.timu.powerboards.production,timeout,,43.89,5.7,904.5,java.lang.InterruptedException
+561847888B7C65013E85111CF833D625538774621251B4A83350C2E6733BCBFE,flutter,com.kylam.biblenote,timeout,,26.25,6.44,905.4,java.lang.InterruptedException
+574A36276951A170377BFE0F8354F3DD649BC46A526596E3E7B4B50988D53276,flutter,com.gecs.shop,crash,,74.09,37.73,127.0,The data flow analysis has failed. Error message: An error occurred while processing <com.stripe.android.core.exception.APIConnectionException$Companion: com.stripe.android.core.exception.APIConnectio
+5783A588AA26252A46CAD39D295F03DE572575300D468156287DF6C4F4C87DD6,flutter,com.sickwallpapers.wallpapers.sadfirogirls,timeout,,35.67,6.3,904.5,java.lang.InterruptedException
+57DB88D94E6C7EA8D68408E42840705126E17A1EBF772A3C00FA2CB62137E765,flutter,com.marii.masa,timeout,,16.77,5.77,901.8,java.lang.InterruptedException
+581DD2B90691733B5B973794EBD70F89C384F6BAE1F6B4426CBE8F52C9A3795A,flutter,com.books.baah,timeout,,20.74,7.96,906.8,java.lang.InterruptedException
+583990141C34B4D97D7D87E3AA87A99BAAC54206E3448212FB1B9421CCC9B5AA,flutter,com.harriercentral.app,crash,,50.24,4.35,69.9,"The data flow analysis has failed. Error message: An error occurred while processing <z0.h: void z(z0.g,int)> in callgraph"
+5936AC20A80ADBA96B1BB470D4F6F130B1036AA31B46C06A28EE1A38E96269E4,flutter,com.ulektz.collegefoods,timeout,,83.53,6.84,902.1,java.lang.InterruptedException
+5992214DBB98AAF6FBD6AA9DB691B2DA9AEEE7742CFB1DCA6641519677CEE520,flutter,com.midljob,crash,,27.39,4.99,67.3,"The data flow analysis has failed. Error message: An error occurred while processing <I0.g: void y(I0.f,int)> in callgraph"
+5A83816A4B4BDB11F29C98847F360358670882CC0B85DC86B0C3AACE0FF465A4,flutter,com.osona.creot.todom,timeout,,76.8,9.51,901.9,java.lang.InterruptedException
+5B3D58287786BB307832F6316272F77F7F4A06F34C19B828DBED137D16A43CE6,flutter,com.tag_hive.saathi.saathi,crash,,74.23,6.55,116.2,The data flow analysis has failed. Error message: An error occurred while processing <A0.a: java.lang.Object f(K2.g)> in callgraph
+6063B9ECDB532F7DBD4E25ECF34B5CD40DD026D18DD674EACDF2651BD4DA9244,flutter,com.newandromo.dev861348.app2171712,timeout,,32.04,6.15,903.3,java.lang.InterruptedException
+60F951E596C3947A593D538C3A1ADD093F787662944A0DAF3080C83FACCE169D,flutter,com.canopixdggmainkjet.cano,timeout,,15.23,15.6,904.2,java.lang.InterruptedException
+62064F0B5360959AAC9B9FC971290DDFE26FF7EDF20AB62A902863C8953C013B,flutter,com.flutter.agritechai,timeout,,22.69,7.07,905.2,java.lang.InterruptedException
+624C9560775246F99241508C98D34FF2033EF186E9B5541E70A069FB1056C6BA,flutter,tv.uscreen.xtremehiphopstreaming,timeout,,57.09,9.27,901.2,java.lang.InterruptedException
+6C134EF154621A30B553195689E33E859255F95BB498B5E56D8C0F2B9DB088F5,flutter,com.musi.badiaa.aghani.raad.methaq,timeout,,66.83,11.87,903.5,java.lang.InterruptedException
+6E49EB1B0D42468F2C57965DF5BADD6315C30D631FF33E542D2AC8F76B2DE899,flutter,com.edmonia.watergongoffline.loans,timeout,,80.92,7.24,902.3,java.lang.InterruptedException
+6ED6543BAC4E585DD6498C8657073B9F200EDA44CDDED001DE7FBBB4F0785F3F,flutter,com.ezead.app,timeout,,18.0,9.25,903.9,java.lang.InterruptedException
+72E49593736C0DBA86370658E9C0B4488C6797ACCFDDB880A7C2D3EAD84F8EF7,flutter,ai.calzen.caloriecounter,crash,,25.01,10.38,116.4,The data flow analysis has failed. Error message: An error occurred while processing <io.sentry.android.core.ContextUtils: io.sentry.android.core.ContextUtils$SideLoadedInfo retrieveSideLoadedInfo(and
+73820DE3C5E733B23865C0D9D22FC25ADFADED744001C2044FC089B1587F39AE,flutter,com.lagu_dj_salting_viral_AtallahA3,timeout,,74.66,9.47,904.6,java.lang.InterruptedException
+7514C577B01FA550555F8FF2454D7C3EBDC9E793F1D6BE1248A21343ECC2BD4A,flutter,br.com.w12.strikersteam,timeout,,16.26,6.31,902.5,java.lang.InterruptedException
+779791804B3F2804893DF3658476F449CA025F7AA6B74458157FE232AF5F0E90,flutter,com.nukkun.muti,crash,,25.42,7.23,142.1,The data flow analysis has failed. Error message: An error occurred while processing <Q2.i: java.lang.Object k(r4.c)> in callgraph
+79EEFD0BBD2CB79C671C80970A9F8695BE310327CC40F18E8CDE175797D1DBC7,flutter,com.practicehub.patient,crash,,16.17,31.56,79.7,The data flow analysis has failed. Error message: An error occurred while processing <com.stripe.android.core.exception.APIConnectionException$Companion: com.stripe.android.core.exception.APIConnectio
+7D4F57C3EA94F5AC6C639AE973D1DEEB6F063A495D2FA288518B32F65674543F,flutter,com.achraf.bts,timeout,,57.96,24.2,903.3,java.lang.InterruptedException
+7E792D07D70F58E20B883B2E8C58B228707622E7FE37661976F522C0B2A163B6,flutter,com.natsukikataoka.studentsns,timeout,,61.64,12.39,904.0,java.lang.InterruptedException
+7E7A3EB5DFA4CCC4FDCF3A8EAEDE79C323C876457FC13FE32E0BAAEAF65D804A,flutter,com.lettersnap.gate,timeout,,58.17,26.16,901.0,java.lang.InterruptedException
+7EF7A19DC52ABE28039796A1734073E1FF75DD3FC3A3382BA41C8832289081EE,flutter,com.car_remainder.app,timeout,,23.85,19.88,904.5,java.lang.InterruptedException
+7F3B535C8815263C61B38ACEA15DF934ED77A18D702D3605FAD8560EEB216B3A,flutter,com.newandromo.dev1373700.app1647906,timeout,,43.7,7.24,902.3,java.lang.InterruptedException
+7F7455E9A31FD26E706C892841570DBF95357B3991318C3F3AD6B69FBB9A7285,flutter,com.reiblar.beerrun,timeout,,52.97,15.56,903.3,java.lang.InterruptedException
+812363CE1182491DBD2BA7B1C748B600B6F1305224196EEC32B4CA61938C60FA,flutter,com.drypaws.school,timeout,,15.5,8.07,904.3,java.lang.InterruptedException
+8272FDDB5781429909DE65E01FB76996FC8FD932D67F67601DE45A1CA67E9DFB,flutter,com.Nature.Revolution.Sounds.Woodpecker,timeout,,24.07,9.52,904.9,java.lang.InterruptedException
+82AA469570B6F42354DB50FFC1A8D02C466432A157C27880573EDD1E2F52D3B0,flutter,com.ocorpoexplica.mensageiro,timeout,,52.18,5.54,903.1,java.lang.InterruptedException
+82C799AEE1362BBAD4721191811E0C1092DA258A83DFE058F16FC6165E1379FA,flutter,com.andromo.dev137436.app254921,timeout,,30.58,11.98,903.6,java.lang.InterruptedException
+837056492F4F5CC6F56736C8C63296765F0BF4DE7F3EAE422D7B32270583A747,flutter,ai.now.app,timeout,,52.85,17.91,903.8,"[main] INFO soot.jimple.infoflow.android.SetupApplication$InPlaceInfoflow - Source lookup done, found 150 sources and 869 sinks."
+83A05C7A1470430835857057793B84D9A4879F120B0C32766AC55CAC63ED07EF,flutter,com.dj.Campuran_Viral.Pecellele,timeout,,64.67,11.98,903.2,java.lang.InterruptedException
+85D9C9B1ED4F038D7C72C60741A041245F8D17CDE13F488DF8FC0D1EE487AE69,flutter,pl.helion.ebookpoint,timeout,,17.15,14.72,903.0,java.lang.InterruptedException
+8928BB81E9BCEA75F68AB14E90DA8ED7004414066A76828183A9D56589BCCBA9,flutter,com.edvinrushitaj.muzeumetekrujes.app,timeout,,33.93,6.6,902.9,java.lang.InterruptedException
+8977EC37D78CA526E42D1911A5E89DCAE208CDE68B2728C36CA537A7F5BD62D2,flutter,com.werewards,timeout,,16.49,3.56,902.1,java.lang.InterruptedException
+8BBEC75C6336AC80904200548CF717B385323341BCA11D6824FD18D0AB816F99,flutter,com.asterisks.vpn,crash,,18.56,5.11,104.1,The data flow analysis has failed. Error message: An error occurred while processing <com.revenuecat.purchases.google.BillingWrapper: void onBillingSetupFinished$lambda$18(com.android.billingclient.ap
+8D717DCF6E803DB03F65F278C2BE0814C5E91959EA666081924FE1BAC3BA9EB2,flutter,com.ciesto.turfbook,timeout,,15.58,18.22,902.9,java.lang.InterruptedException
+8E8C797DD22BB0C8A2AD03931EBA65E9692C3E32B0469D160E606A44586EB905,flutter,com.andromo.dev605364.app677200,timeout,,19.93,5.55,903.8,java.lang.InterruptedException
+8FC3D7F7B0688B05BBFB872AE42B9DD5DED350FF1CEC9AFD940625BC6F57ED0D,flutter,com.hrghazali.seerateayeshasiddiqahindi,timeout,,17.94,7.87,901.2,java.lang.InterruptedException
+91FA5A0BDEF5BDF17FD6F7DD0CC91625F50CD49C5CB97CC3AB4CF3B13A8CBB3E,flutter,com.wiraku.theantsunderground.guide2021,timeout,,32.13,5.57,903.2,java.lang.InterruptedException
+95AE7F1F7E0108529F284DEA3A73E2A774721997C3DA67DA69F544AA064CD613,flutter,com.alwan.wahid,timeout,,64.59,3.21,976.9,java.lang.InterruptedException
+96740C57C5976DE43BCAE53AFAD7697950C83E416576EE769C34D42A8B3CADAF,flutter,com.engz.exm,timeout,,25.57,5.87,902.5,java.lang.InterruptedException
+9718148FBA02B468006A49E92D80CDE70332DE4D7136924684DE440D4DAA6107,flutter,com.misstastehk.play.store,timeout,,16.47,7.35,902.9,java.lang.InterruptedException
+97FA3FAE7ADE22C250A91B73C3F128B6A9870A395429105F96123B68BEFD579F,flutter,xyz.agapp.rubikssquare,timeout,,18.86,13.15,903.7,java.lang.InterruptedException
+991664B319302AAF52A0C8709E90160F066AEF7C6D39A11EA034258FF8A0C10D,flutter,com.hoki.recordofragnarok,timeout,,56.59,5.82,902.9,java.lang.InterruptedException
+9974C86AB55E454949E0A4D4E7ADA42667F41C9824B6FA67A26862558CB8F427,flutter,com.avarorastudio.lagufendikadellafeatyeniinkamistermendem2021,timeout,,61.03,7.22,902.0,java.lang.InterruptedException
+9E0AC139227F138EF1DC7EE283594ADD300A26A4EE5A09369429571D5B3789A9,flutter,vn.com.wineclub,timeout,,18.71,3.2,904.3,java.lang.InterruptedException
+A1AC7E67F9D8F453350B99EDB7F658C55FDC4EF3E019DF673183BBB013F0BF5B,flutter,it.tredsolution.at80005440054,timeout,,28.81,3.28,904.1,java.lang.InterruptedException
+A1C5A29CDBC4A71D4C8C9188D774AADF8072CDAF2EBB7C0A4BF55A09244E2486,flutter,co.ke.litemore.android.lda,timeout,,26.2,21.16,903.6,java.lang.InterruptedException
+A1DFEFAD874CB3931FAD21CD0E6D65D74EB33ACE09FD6522B885B53CBFD9BBE0,flutter,com.yenimetotelifba.elifba,timeout,,37.77,7.08,903.8,java.lang.InterruptedException
+A2BE175819935EFA27F20625B819A7172FFB01D54765454C83EECD7B57629657,flutter,com.coolboy.dag,timeout,,22.04,7.3,904.1,java.lang.InterruptedException
+A32D8E76CB09A473ED547088735B87F019FF1BD51F9DA5649AC8EA0F5B0C7141,flutter,com.ocsolution.kent_ridge,timeout,,20.99,12.75,903.8,java.lang.InterruptedException
+A32D9AA9B66B69453278FDA0C827F94750E5F1D95B6C00421DA4F9ACD3D7BAB2,flutter,com.enhavocskillgamez.speakllo,timeout,,48.12,11.53,904.4,java.lang.InterruptedException
+A41B8CB55CF43FB21525E9996BFE7F55B5DBEBDAB0C78AD8D8D9D15A60830E53,flutter,legworkout.formen.legsworkoutstraining,timeout,,37.34,14.64,903.0,java.lang.InterruptedException
+A5AA5CDE0DCA3484549DD91B8E26DDF0848E91E763B256C54CD550CF32851E90,flutter,com.Cook.Food.Recipes,timeout,,24.35,7.69,903.6,java.lang.InterruptedException
+AA8F4AFE1F4963678087DC466B1A7180B4C20C0D421B7ED47CE5381BAB70B0B1,flutter,com.future_internet.shjmedia,timeout,,72.78,5.1,903.5,java.lang.InterruptedException
+AB1F75097BD7C7496A18F268A2D5D9A39EF56D8FAF0BB26027A5F3E90E6FA913,flutter,dalindapps.pineapple.wallpaper,timeout,,36.59,9.2,901.5,java.lang.InterruptedException
+ACE52922465BDEEFBA17B695370E6CF66925E5ADA20412A1CC71F69010C389BD,flutter,il.co.myshop.lpasta,timeout,,20.18,14.79,903.2,java.lang.InterruptedException
+AD94F0DAD8FDCBD2D48D74C77287075323621E2A42CBD20176717F31D32B27E2,flutter,com.maorlazer.linasihapps.apk004,timeout,,46.86,7.24,901.6,java.lang.InterruptedException
+B58D7E6B1009550586D6567976D1014E935A46E0529ABF93753B01C7CDE8089B,flutter,com.westchiropractic.patient,crash,,33.95,30.04,58.0,The data flow analysis has failed. Error message: An error occurred while processing <com.stripe.android.core.exception.APIConnectionException$Companion: com.stripe.android.core.exception.APIConnectio
+B5BB7816DD9B2E153E3DA12584404EC627BAD209856343727D978B552073D7C1,flutter,com.privilee.privilee,timeout,,84.42,25.36,904.4,java.lang.InterruptedException
+B67853669750F06761B281FE43DD6AE667EF062E57F1707CB292128946B432C6,flutter,com.iskycreative.woodenbakeryqatar,timeout,,23.19,6.86,904.0,java.lang.InterruptedException
+B7EABA63A1426D18B183E84A37F4D736183ED1112F9F4AA0EE24F666D5B6753E,flutter,com.goodbarber.plantation,timeout,,43.2,6.26,905.5,java.lang.InterruptedException
+B863F0239DA1D0BD33F07CB9849EFF5DEF1598D7FC668F3D70FE26BC0D4E2E7F,flutter,com.neubergdiagnostics,timeout,,20.52,13.55,903.4,java.lang.InterruptedException
+B8D7B27B97C06A2CBC3A6119541BDAAD7009BB7466F91B93CA40A872082E1779,flutter,com.husso.viantekettle,timeout,,17.15,15.35,902.5,java.lang.InterruptedException
+B8D80F203C36FDCAB3A78C09B3CE8FBF00F8A33A2C31D3B2AD6B0C128CAC8FA8,flutter,com.yahlli.pogo,timeout,,17.15,12.83,903.1,java.lang.InterruptedException
+B9D11312F74721E4DABFEBDEB7E4AF9EB22A7E4EA7BE20F25A28CEFEF489CC39,flutter,com.alertaware.mobile,crash,,24.52,7.48,83.9,The data flow analysis has failed. Error message: An error occurred while processing <A7.d: void run()> in callgraph
+BB6904783C22DEA063D8CBA88C6AD336855396CD3FD970862226E61E7E11A4B6,flutter,com.stdytodrv.inca,timeout,,17.16,10.36,905.4,java.lang.InterruptedException
+BB6D383D0819B77B57DB135686E04B7B2C4381D05E2C4CD68FB037E0723E8030,flutter,com.falektayyeb.ft,timeout,,26.66,7.56,902.5,java.lang.InterruptedException
+BC5A9D722F95690FBBF00E94C3087C18D34C90B2546B46B863C252D2A1E9D9FB,flutter,com.degustur.mobile,timeout,,19.48,16.61,901.5,java.lang.InterruptedException
+BEBBA2D1A5789C254ACAFB620CEC42A6CDBC80E87DA865AEFC956D5FA14F2D0B,flutter,app.predibets.com,timeout,,16.68,10.32,902.9,java.lang.InterruptedException
+C02CB2E5A5CB102E6CC3AAAB34D833EB9A8DDA58577E25F2D4B0AAEFC1786B20,flutter,com.sirma.adamall,timeout,,28.73,4.52,925.3,java.lang.InterruptedException
+C2E3A8412478F936965BC1F58EF60E6710AAD8BE0855DEB4BB5D80653B6B26F3,flutter,com.runningworldcup.mobile,timeout,,21.62,14.0,904.3,java.lang.InterruptedException
+C5653DAD4E28B8C2BDA30DC55BB711B425F19D1C0FCBFE6FC11227965C530DDF,flutter,com.muslimpergi.alif,timeout,,17.84,12.6,903.3,java.lang.InterruptedException
+C597504FD95C4C3244BD23184CFEE72791842D90BBACD56EB8A329B183BE11D6,flutter,com.collabs.collabeat,timeout,,20.55,7.24,901.3,java.lang.InterruptedException
+CA7448E17CCFC6D54C7C0BA026D0C4C851DD1232028BB95668E6098174CE5EAD,flutter,com.developerinqatar.spor,timeout,,22.68,12.49,905.9,java.lang.InterruptedException
+CB0B3AB97071174B1257A4D83A862D5B81F2FEF68932A672D5FCD1F894A9EC8C,flutter,com.microsoftsurfaceearbud.khaled112,timeout,,31.44,15.6,902.8,java.lang.InterruptedException
+D00BDC5F337B822CE66AC36D21BD6B38C6C2533EBDC6600D9C9385C0088B6260,flutter,com.sandijs.what_should_i_eat,timeout,,46.75,4.42,905.7,java.lang.InterruptedException
+D55220CA96F5767FA56C7B8BAA5DA4A35C71BB2D0212BE2536AB724116A9942B,flutter,easysoft.com.easyschool.ambassadoracademy,crash,,49.88,7.28,87.4,The data flow analysis has failed. Error message: An error occurred while processing <K0.d: java.io.Serializable j(java.nio.ByteOrder)> in callgraph
+D8BF8FB31273D6FE62701891AC87E418C6AE8EF5A941B4296AA8E771853E0012,flutter,com.newandromo.dev22199.app1634219,timeout,,21.34,5.72,902.7,java.lang.InterruptedException
+DA2A24B2875E204599C376A5E87DA0739667ACBA7A8F2B8626EFD1C91C76FE31,flutter,com.pioneers.alhussan,timeout,,25.42,5.81,902.3,java.lang.InterruptedException
+DB3B83320A26F55028ABA3F900A7C14D6853CBF9B733F45F5BBD2F12BBA134D2,flutter,memori.app,timeout,,36.28,16.24,902.6,java.lang.InterruptedException
+DB4FDE6C56F895F6956CC432D60EBE91C099F5E103C5538DF530CF6DF70B063C,flutter,com.mostaqeem.mostaqeem_v1,timeout,,34.51,16.41,904.2,java.lang.InterruptedException
+DC3529DE488EEEE8D395BEF43C079DACDF22B2260E34C057FE046FAD43038533,flutter,com.clipp.lojagasdriver,timeout,,59.76,16.45,902.5,java.lang.InterruptedException
+DC90A5E3ED62DA4BE25448BC601D33879D36DA6326602BBFAA413D359508C847,flutter,com.snu.snu_read_app,timeout,,50.93,9.62,903.2,java.lang.InterruptedException
+DEC55A91AB6470DFA5AE9B44FD589533D5A1A8EC06B095402BE145851B3855A6,flutter,com.newandromo.dev7410.app1694763,timeout,,19.03,6.28,902.3,java.lang.InterruptedException
+DF390B7076FEF4D2596FEBA9CAC713F189FF193CF5A53D31B4430E561A206A52,flutter,com.videocallmiraculous.ladybugfakecall.Marinettefakechat,timeout,,17.74,10.71,903.3,java.lang.InterruptedException
+E4A6CF9A3A39A3386327941E7BB09ED113CBBE5C27E1ACC429536048706E9C74,flutter,com.newandromo.dev544776.app1629571,timeout,,22.74,5.82,905.0,java.lang.InterruptedException
+E4D605925200552B328DD00C828BEA646557FA96DE42CE3DC3498601DD32768E,flutter,com.mab.shoppingkingls,timeout,,24.93,9.35,903.9,java.lang.InterruptedException
+E5C2CD01EB16AF5AADF750751A44A91B950D4CA2CA6B508DA503A2C4ACB68610,flutter,com.pulsa.galeripay,timeout,,38.25,13.16,908.5,java.lang.InterruptedException
+EA253D087DEA35AA06DCA39B174101BD681AE3403C616778AB403D6E7D7DD40E,flutter,com.progresssnap.progress_snap,timeout,,52.41,13.17,903.2,java.lang.InterruptedException
+EC174D919F6B18CB3E4A7E7A9BD4DA74FFDFF6913E76F8436549D1804FBCAD85,flutter,com.ubs.midecare,timeout,,22.17,4.0,902.2,java.lang.InterruptedException
+ECB27195DF643748A433C54FB49612291A81437C3365925382A6B677FC5579F9,flutter,com.vinofyapp.vinofy_app,timeout,,18.88,18.64,903.7,java.lang.InterruptedException
+ED7DA1EE1AEC948550E5E44572F8264FF1FEC1E04ABD26A201747D3E9D0E7703,flutter,com.supermenu.levinloja,timeout,,29.63,2.75,902.7,java.lang.InterruptedException
+EEBAA01761D6B533B738991D38AC703CEFF845499629DDE23A4F68EB3FE29FD2,flutter,com.al7osam.runnerapp,timeout,,15.55,7.88,906.5,java.lang.InterruptedException
+EEC07DD713C00387B4AF04AEB40C6C73C46DDEEF9322CB5B2289C2E829BCB023,flutter,com.hipro.space,timeout,,26.62,24.17,902.2,java.lang.InterruptedException
+EEF25828B4D4200E0EDBE58BEC8FD2AEF9CD822436484154DAA42B2E6B6945E7,flutter,io.bookingboard.mobile.icefit,crash,,19.34,11.14,76.7,"The data flow analysis has failed. Error message: An error occurred while processing <io.sentry.android.core.Y: io.sentry.android.core.Y$a x(android.content.Context,io.sentry.ILogger,io.sentry.android"
+EF4C3358F6AC92DB10908B6DA43175E34A2DAF1BCBB937E6FCED2CF5A8FBDA13,flutter,com.becaremslink.becare,timeout,,80.27,17.57,902.4,java.lang.InterruptedException
+F8C2DCAB39021270D3DB0C53BE81BD41F61EE59C6601E37085CC9575B37427A6,flutter,com.ai.vitalizer,timeout,,18.74,19.99,902.4,java.lang.InterruptedException
+FA0DCFAAE0CA7C4BBB577DE75BF88FCFD5A71A8483BDAAE1472B3E4683930DE3,flutter,com.titis,timeout,,16.15,7.69,903.5,java.lang.InterruptedException
+FAEB924609A85A822EFB77FCE4D81646D145B39052EE8EEC7265BB62A8611609,flutter,com.hihome.customer,timeout,,17.43,7.17,904.3,java.lang.InterruptedException
+FB864C24CEA6DD64095E212C39AD63C7B903D3DAC727C005C138B45B3BDD1C24,flutter,il.co.myshop.drinkbox,crash,,32.61,15.61,52.3,"The data flow analysis has failed. Error message: An error occurred while processing <l9.b: void <init>(java.util.Map,java.util.Map)> in callgraph"
+FD71BA5511BA155FF6EF6D11C024EAA1D4F818AD30C08B3A96733221DEA8F277,flutter,com.doublefs.halara,timeout,,15.64,24.64,902.2,java.lang.InterruptedException
+FE347A55B4BA9F4B3457A59359DE343872986042E8F0D6E814C444C11A82C86D,flutter,net.chocolateicecreamwallpaper.baksom,timeout,,24.81,9.5,906.7,java.lang.InterruptedException
+FFA4317D3A61BA4111D7BA6ADC791D63283BF636847389CE83259AE85CE1E7A2,flutter,com.carpictureug.car,crash,,42.18,9.45,99.4,The data flow analysis has failed. Error message: An error occurred while processing <Y2.W: java.util.List b()> in callgraph

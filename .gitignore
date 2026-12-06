@@ -1,0 +1,16 @@
+# APKs and native libraries are not part of the repository
+*.apk
+*.idsig
+*.so
+# raw run logs can contain device data
+*_logcat.txt
+*_events.jsonl
+canaries.json
+server_log.jsonl
+# tool output and build files
+node_modules/
+__pycache__/
+*.pyc
+sootOutput/
+blutter_out/
+*_bundle.js

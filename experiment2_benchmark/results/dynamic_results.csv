@@ -1,0 +1,39 @@
+case,category,status,events,hooks_loaded,hook_errors,app_channels_seen,dart_to_java_calls,methods_called,canary_crossed_channel,http_requests,net_leak,net_leak_stack,net_leak_line,log_leak,log_leak_tag,dynamic_flags_leak,leak_expected,verdict
+B01,Java-only control,ran,83,yes,,bench/main,1,"<read error Error: position(): argument types do not match any of:
+	.overload('int')
+	.overload('int')>",no,1,yes,Java,POST /java?case=B01 HTTP/1.1,no,,YES,YES,TP (found)
+B02,"Channel round trip, Java sink",ran,86,yes,,bench/main,2,"<read error Error: position(): argument types do not match any of:
+	.overload('int')
+	.overload('int')>",yes,1,yes,Java,POST /java?case=B02 HTTP/1.1,no,,YES,YES,TP (found)
+B03,Dart-only network,ran,84,yes,,bench/main,1,"<read error Error: position(): argument types do not match any of:
+	.overload('int')
+	.overload('int')>",yes,1,yes,Dart,POST /dart?case=B03 HTTP/1.1,no,,YES,YES,TP (found)
+B04,Asynchronous (EventChannel stream),ran,88,yes,,bench/stream,2,"<read error Error: position(): argument types do not match any of:
+	.overload('int')
+	.overload('int')>",yes,1,yes,Dart,POST /dart?case=B04 HTTP/1.1,no,,YES,YES,TP (found)
+B05,BasicMessageChannel,ran,33,no,,bench/loc;bench/log,2,"<read error Error: position(): argument types do not match any of:
+	.overload('int')
+	.overload('int')>",yes,1,yes,Java,POST /java?case=B05 HTTP/1.1,yes,bench,YES,YES,TP (found)
+B06,Lifecycle-dependent,ran,86,yes,,bench/main,1,"<read error Error: position(): argument types do not match any of:
+	.overload('int')
+	.overload('int')>",yes,1,yes,Dart,POST /dart?case=B06 HTTP/1.1,no,,YES,YES,TP (found)
+B07,"Channel round trip, log sink",ran,85,yes,,bench/main,2,"<read error Error: position(): argument types do not match any of:
+	.overload('int')
+	.overload('int')>",yes,0,no,,,yes,bench,YES,YES,TP (found)
+B08,"Hidden path (user tap), Dart sink",ran,79,yes,,,0,,no,0,no,,,no,,NO,YES,FN (missed)
+B09,"Hidden path (user tap), Java sink",ran,79,yes,,,0,,no,0,no,,,no,,NO,YES,FN (missed)
+N01,Negative: display only,ran,82,yes,,bench/main,1,"<read error Error: position(): argument types do not match any of:
+	.overload('int')
+	.overload('int')>",yes,0,no,,,no,,NO,NO,TN (correct)
+N02,Negative: constant sent,ran,84,yes,,bench/main,1,"<read error Error: position(): argument types do not match any of:
+	.overload('int')
+	.overload('int')>",no,1,no,,,no,,NO,NO,TN (correct)
+B02o,Obfuscated build of B02,ran,86,yes,,bench/main,2,"<read error Error: position(): argument types do not match any of:
+	.overload('int')
+	.overload('int')>",yes,1,yes,Java,POST /java?case=B02o HTTP/1.1,no,,YES,YES,TP (found)
+B03o,Obfuscated build of B03,ran,84,yes,,bench/main,1,"<read error Error: position(): argument types do not match any of:
+	.overload('int')
+	.overload('int')>",yes,1,yes,Dart,POST /dart?case=B03o HTTP/1.1,no,,YES,YES,TP (found)
+B04o,Obfuscated build of B04,ran,88,yes,,bench/stream,2,"<read error Error: position(): argument types do not match any of:
+	.overload('int')
+	.overload('int')>",yes,1,yes,Dart,POST /dart?case=B04o HTTP/1.1,no,,YES,YES,TP (found)

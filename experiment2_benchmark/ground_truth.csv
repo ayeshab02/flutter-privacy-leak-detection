@@ -1,0 +1,15 @@
+case,package,apk,category,leak_expected,trigger,flow,obfuscated
+B01,com.thesis.bench.b01_java_only,B01_b01_java_only.apk,Java-only control,YES,start,Kotlin location -> Kotlin HttpURLConnection (Dart only triggers),False
+B02,com.thesis.bench.b02_channel_java,B02_b02_channel_java.apk,"Channel round trip, Java sink",YES,start,Kotlin location -> MethodChannel -> Dart -> MethodChannel -> Kotlin HttpURLConnection,False
+B03,com.thesis.bench.b03_dart_network,B03_b03_dart_network.apk,Dart-only network,YES,start,Kotlin location -> MethodChannel -> Dart -> package:http,False
+B04,com.thesis.bench.b04_async_stream,B04_b04_async_stream.apk,Asynchronous (EventChannel stream),YES,start,Kotlin location -> EventChannel -> Dart Stream.asyncMap + Future.delayed -> package:http,False
+B05,com.thesis.bench.b05_basic_message,B05_b05_basic_message.apk,BasicMessageChannel,YES,start,Kotlin location -> BasicMessageChannel -> Dart -> BasicMessageChannel -> Kotlin Log.d + HttpURLConnection,False
+B06,com.thesis.bench.b06_lifecycle,B06_b06_lifecycle.apk,Lifecycle-dependent,YES,pause_resume,"Kotlin location -> MethodChannel -> Dart, sent with package:http only after pause/resume",False
+B07,com.thesis.bench.b07_channel_log,B07_b07_channel_log.apk,"Channel round trip, log sink",YES,start,Kotlin location -> MethodChannel -> Dart -> MethodChannel -> Kotlin Log.d,False
+B08,com.thesis.bench.b08_hidden_dart,B08_b08_hidden_dart.apk,"Hidden path (user tap), Dart sink",YES,tap,Only after the user taps the screen: Kotlin location -> MethodChannel -> Dart -> package:http,False
+B09,com.thesis.bench.b09_hidden_java,B09_b09_hidden_java.apk,"Hidden path (user tap), Java sink",YES,tap,Only after the user taps the screen: Kotlin location -> MethodChannel -> Dart -> MethodChannel -> Kotlin HttpURLConnection,False
+N01,com.thesis.bench.n01_display_only,N01_n01_display_only.apk,Negative: display only,NO,start,"Kotlin location -> MethodChannel -> Dart -> shown on screen, never sent",False
+N02,com.thesis.bench.n02_constant_send,N02_n02_constant_send.apk,Negative: constant sent,NO,start,Kotlin reads location but sends only a constant string over HttpURLConnection,False
+B02o,com.thesis.bench.b02o_channel_java_obf,B02o_b02o_channel_java_obf.apk,Obfuscated build of B02,YES,start,"same as B02, built with --obfuscate",True
+B03o,com.thesis.bench.b03o_dart_network_obf,B03o_b03o_dart_network_obf.apk,Obfuscated build of B03,YES,start,"same as B03, built with --obfuscate",True
+B04o,com.thesis.bench.b04o_async_stream_obf,B04o_b04o_async_stream_obf.apk,Obfuscated build of B04,YES,start,"same as B04, built with --obfuscate",True

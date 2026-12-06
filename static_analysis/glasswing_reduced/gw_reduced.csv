@@ -1,0 +1,15 @@
+case,status,seconds,infoflow_results,methodchannels,eventchannels,callgraph
+B01,completed,11,0,0,0,6024
+B02,completed,9,0,0,0,6028
+B02o,completed,11,0,0,0,6028
+B03,completed,10,0,0,0,5929
+B03o,completed,11,0,0,0,5929
+B04,completed,11,0,0,19,5980
+B04o,completed,9,0,0,19,5980
+B05,completed,9,0,0,0,6029
+B06,completed,10,0,0,0,5929
+B07,completed,10,0,0,0,5934
+B08,completed,9,0,0,0,5929
+B09,completed,10,0,0,0,6028
+N01,completed,10,0,0,0,5929
+N02,completed,9,0,0,0,5988

@@ -1,0 +1,17 @@
+metric,value
+flutter_apps_verified,501.0
+flutter_completed,338.0
+native_baseline_completed,0.0
+median_components,14.0
+median_callgraph_edges,8591.0
+median_sources,4.0
+median_sinks,108.0
+median_leaks,45.0
+median_runtime_sec,129.05
+median_apk_mb,27.0
+median_dex_share,0.3378016085790885
+flutter_zero_sources,2.0
+flutter_zero_leaks,27.0
+flutter_any_leak,311.0
+privacy_surface_apps,262.0
+blind_spot_suspects,21.0

@@ -1,0 +1,4 @@
+# Python 3.10 or newer
+androguard==4.1.4      # static_analysis/static_flutter.py (Java side)
+lief                   # dynamic_frida/patch_apks.py (adds the Frida gadget to libflutter.so)
+matplotlib             # experiment1_flowdroid/flowdroid_eval.py (figures)

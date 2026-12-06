@@ -1,0 +1,11 @@
+id,package,apk_mb,dart_version,blutter,dart_code_recovered,app_channels_static,static_flag,static_kinds,static_java_flow,flowdroid_status,flowdroid_leaks,flowdroid_location_flows,flowdroid_location_sinks,dynamic_status,hooks,app_channels_runtime,channel_msgs,location_crossed_channel,location_channels,hosts_dart_threads,hosts_dart,java_tls_writes,canary_java_tls,canary_plain_http,canary_log
+R01,com.consorcio.artdzign,45.92,2.12.2,failed,no,0,YES,J,Landroidx/appcompat/app/k;->c->log,completed,70.0,0,,ran,yes,2,2,no,,0,,7,no,no,no
+R02,cn.eps.scooter,30.06,2.13.0,failed,no,0,YES,J,Landroidx/appcompat/app/TwilightManager;->getLastKnownLocationForProvider->log;Lcom/baseflow/geolocator/location/FusedLo,completed,46.0,0,,ran,yes,0,0,no,,0,,0,no,no,no
+R03,com.tns.sales.sigma.live,32.2,2.19.1,ok,yes,33,NO,-,,completed,45.0,8,file;log,ran,yes,7,32,no,,2,google.com;play.google.com,0,no,no,no
+R04,com.supermenu.levinloja,29.63,unknown,failed,no,0,NO,-,,timeout,,0,,ran,yes,3,3,no,,0,,9,no,no,no
+R05,com.techm.csr,30.63,2.8.4,failed,no,0,YES,J,Landroidx/appcompat/app/k;->a->log,completed,1.0,0,,ran,yes,1,1,no,,0,,0,no,no,no
+R06,in.gov.ap.acb.citizen,53.17,2.19.6,ok,yes,23,NO,-,,completed,44.0,0,,ran,yes,3,11,no,,1,14400.ap.gov.in,0,no,no,no
+R07,com.amatak.mycellcard,64.3,3.7.2,ok,no,33,YES,J,Lj/F;->c->log,completed,56.0,4,other,ran,yes,15,117,no,,1,selfcareapi.cellcard.com.kh,8,no,no,no
+R08,com.wescj.crowdpleaser,25.23,2.19.6,ok,yes,13,NO,-,,completed,44.0,0,,ran,yes,9,27,yes,flutter.baseflow.com/geolocator;plugins.flutter.io/firebase_crashlytics;plugins.flutter.io/firebase_functions,0,,8,yes,no,no
+R09,com.ff.aiagronomist,35.73,3.1.3,ok,yes,12,YES,J,Ld/m;->c->log,completed,44.0,0,,ran,yes,6,29,no,,1,fonts.gstatic.com,2,no,no,no
+R10,com.csm.unicornmobile,54.47,3.0.0,ok,yes,26,YES,J,Lg/m;->c->log,completed,44.0,0,,ran,yes,11,33,no,,0,,0,no,no,no

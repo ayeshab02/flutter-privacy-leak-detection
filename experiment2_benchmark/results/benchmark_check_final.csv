@@ -1,0 +1,15 @@
+case,category,trigger,leak_expected,leak_before_user_action,requests,leak_observed,via,status,benchmark_valid,run,note
+B01,Java-only control,start,YES,NO,1,YES,java,ran,OK,run1 23:31,
+B02,"Channel round trip, Java sink",start,YES,NO,1,YES,java,ran,OK,run1 23:31,
+B03,Dart-only network,start,YES,NO,1,YES,dart,ran,OK,rerun 23:46,re-run 23:46 after flutter clean (run 1 APK had stale emulator URL 10.0.2.2)
+B04,Asynchronous (EventChannel stream),start,YES,NO,1,YES,dart,ran,OK,run1 23:31,
+B05,BasicMessageChannel,start,YES,NO,1,YES,java;log,ran,OK,run1 23:31,
+B06,Lifecycle-dependent,pause_resume,YES,NO,1,YES,dart,ran,OK,run1 23:31,
+B07,"Channel round trip, log sink",start,YES,NO,0,YES,log,ran,OK,run1 23:31,
+B08,"Hidden path (user tap), Dart sink",tap,YES,NO,1,YES,dart,ran,OK,rerun 23:46,re-run 23:46; automated tap only
+B09,"Hidden path (user tap), Java sink",tap,YES,NO,1,YES,java,ran,OK,rerun 23:46,re-run 23:46; automated tap only
+N01,Negative: display only,start,NO,NO,0,NO,,ran,OK,run1 23:31,
+N02,Negative: constant sent,start,NO,NO,1,NO,,ran,OK,run1 23:31,
+B02o,Obfuscated build of B02,start,YES,NO,1,YES,java,ran,OK,run1 23:31,
+B03o,Obfuscated build of B03,start,YES,NO,1,YES,dart,ran,OK,run1 23:31,
+B04o,Obfuscated build of B04,start,YES,NO,1,YES,dart,ran,OK,run1 23:31,

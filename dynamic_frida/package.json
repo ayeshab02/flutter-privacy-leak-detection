@@ -1,0 +1,15 @@
+{
+  "name": "flutter-privacy-hooks",
+  "private": true,
+  "description": "Frida hooks for Flutter apps (FlutterJNI channels, network, log). Bundle with frida-compile before patching the APKs.",
+  "scripts": {
+    "build": "frida-compile hooks.js -o hooks_bundle.js",
+    "build-rw": "frida-compile hooks_rw.js -o hooks_rw_bundle.js"
+  },
+  "dependencies": {
+    "frida-java-bridge": "7.1.0"
+  },
+  "devDependencies": {
+    "frida-compile": "19.1.0"
+  }
+}

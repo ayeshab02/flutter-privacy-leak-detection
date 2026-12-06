@@ -1,0 +1,434 @@
+{
+ "B01": {
+  "dart": {
+   "package": "b01_java_only",
+   "dart_recovered": true,
+   "dart_instr": 251,
+   "channels": [
+    [
+     "MethodChannel",
+     "bench/main"
+    ]
+   ],
+   "urls": [],
+   "flows": []
+  },
+  "java": {
+   "handler_classes": 17,
+   "handler_source": true,
+   "handler_net": true,
+   "handler_log": true,
+   "j_flows": [
+    {
+     "method": "LC/a;->c",
+     "sink": "network"
+    }
+   ]
+  }
+ },
+ "B02": {
+  "dart": {
+   "package": "b02_channel_java",
+   "dart_recovered": true,
+   "dart_instr": 264,
+   "channels": [
+    [
+     "MethodChannel",
+     "bench/main"
+    ]
+   ],
+   "urls": [],
+   "flows": [
+    {
+     "function": "runCase",
+     "read": "invokeMethod",
+     "sink": "channel_to_java"
+    },
+    {
+     "function": "caseBody",
+     "read": "invokeMethod",
+     "sink": "channel_to_java"
+    }
+   ]
+  },
+  "java": {
+   "handler_classes": 17,
+   "handler_source": true,
+   "handler_net": true,
+   "handler_log": true,
+   "j_flows": [
+    {
+     "method": "LC/a;->c",
+     "sink": "network"
+    }
+   ]
+  }
+ },
+ "B02o": {
+  "dart": {
+   "package": null,
+   "dart_recovered": false,
+   "dart_instr": 0,
+   "channels": [
+    [
+     "MethodChannel",
+     "bench/main"
+    ]
+   ],
+   "urls": [],
+   "flows": []
+  },
+  "java": {
+   "handler_classes": 17,
+   "handler_source": true,
+   "handler_net": true,
+   "handler_log": true,
+   "j_flows": [
+    {
+     "method": "LC/a;->c",
+     "sink": "network"
+    }
+   ]
+  }
+ },
+ "B03": {
+  "dart": {
+   "package": "b03_dart_network",
+   "dart_recovered": true,
+   "dart_instr": 279,
+   "channels": [
+    [
+     "MethodChannel",
+     "bench/main"
+    ]
+   ],
+   "urls": [
+    "http://127.0.0.1:8080/dart\\?case=B03"
+   ],
+   "flows": [
+    {
+     "function": "runCase",
+     "read": "invokeMethod",
+     "sink": "dart_http"
+    },
+    {
+     "function": "caseBody",
+     "read": "invokeMethod",
+     "sink": "dart_http"
+    }
+   ]
+  },
+  "java": {
+   "handler_classes": 17,
+   "handler_source": true,
+   "handler_net": false,
+   "handler_log": true,
+   "j_flows": []
+  }
+ },
+ "B03o": {
+  "dart": {
+   "package": null,
+   "dart_recovered": false,
+   "dart_instr": 0,
+   "channels": [
+    [
+     "MethodChannel",
+     "bench/main"
+    ]
+   ],
+   "urls": [
+    "http://127.0.0.1:8080/dart\\?case=B03o"
+   ],
+   "flows": []
+  },
+  "java": {
+   "handler_classes": 17,
+   "handler_source": true,
+   "handler_net": false,
+   "handler_log": true,
+   "j_flows": []
+  }
+ },
+ "B04": {
+  "dart": {
+   "package": "b04_async_stream",
+   "dart_recovered": true,
+   "dart_instr": 282,
+   "channels": [
+    [
+     "EventChannel",
+     "bench/stream"
+    ]
+   ],
+   "urls": [
+    "http://127.0.0.1:8080/dart\\?case=B04"
+   ],
+   "flows": [
+    {
+     "function": "runCase",
+     "read": "EventChannel",
+     "sink": "dart_http"
+    },
+    {
+     "function": "caseBody",
+     "read": "EventChannel",
+     "sink": "dart_http"
+    }
+   ]
+  },
+  "java": {
+   "handler_classes": 1,
+   "handler_source": true,
+   "handler_net": false,
+   "handler_log": true,
+   "j_flows": []
+  }
+ },
+ "B04o": {
+  "dart": {
+   "package": null,
+   "dart_recovered": false,
+   "dart_instr": 0,
+   "channels": [],
+   "urls": [
+    "http://127.0.0.1:8080/dart\\?case=B04o"
+   ],
+   "flows": []
+  },
+  "java": {
+   "handler_classes": 1,
+   "handler_source": true,
+   "handler_net": false,
+   "handler_log": true,
+   "j_flows": []
+  }
+ },
+ "B05": {
+  "dart": {
+   "package": "b05_basic_message",
+   "dart_recovered": true,
+   "dart_instr": 257,
+   "channels": [
+    [
+     "BasicMessageChannel",
+     "bench/loc"
+    ],
+    [
+     "BasicMessageChannel",
+     "bench/log"
+    ]
+   ],
+   "urls": [],
+   "flows": [
+    {
+     "function": "runCase",
+     "read": "BasicMessageChannel.send",
+     "sink": "channel_to_java"
+    },
+    {
+     "function": "caseBody",
+     "read": "BasicMessageChannel.send",
+     "sink": "channel_to_java"
+    }
+   ]
+  },
+  "java": {
+   "handler_classes": 17,
+   "handler_source": true,
+   "handler_net": true,
+   "handler_log": true,
+   "j_flows": [
+    {
+     "method": "LC/a;->e",
+     "sink": "network"
+    }
+   ]
+  }
+ },
+ "B06": {
+  "dart": {
+   "package": "b06_lifecycle",
+   "dart_recovered": true,
+   "dart_instr": 315,
+   "channels": [
+    [
+     "MethodChannel",
+     "bench/main"
+    ]
+   ],
+   "urls": [
+    "http://127.0.0.1:8080/dart\\?case=B06"
+   ],
+   "flows": [
+    {
+     "function": "didChangeAppLifecycleState",
+     "read": "invokeMethod",
+     "sink": "dart_http"
+    },
+    {
+     "function": "sendAfterResume",
+     "read": "invokeMethod",
+     "sink": "dart_http"
+    }
+   ]
+  },
+  "java": {
+   "handler_classes": 17,
+   "handler_source": true,
+   "handler_net": false,
+   "handler_log": true,
+   "j_flows": []
+  }
+ },
+ "B07": {
+  "dart": {
+   "package": "b07_channel_log",
+   "dart_recovered": true,
+   "dart_instr": 264,
+   "channels": [
+    [
+     "MethodChannel",
+     "bench/main"
+    ]
+   ],
+   "urls": [],
+   "flows": [
+    {
+     "function": "runCase",
+     "read": "invokeMethod",
+     "sink": "channel_to_java"
+    },
+    {
+     "function": "caseBody",
+     "read": "invokeMethod",
+     "sink": "channel_to_java"
+    }
+   ]
+  },
+  "java": {
+   "handler_classes": 17,
+   "handler_source": true,
+   "handler_net": false,
+   "handler_log": true,
+   "j_flows": [
+    {
+     "method": "LC/a;->c",
+     "sink": "log"
+    }
+   ]
+  }
+ },
+ "B08": {
+  "dart": {
+   "package": "b08_hidden_dart",
+   "dart_recovered": true,
+   "dart_instr": 282,
+   "channels": [
+    [
+     "MethodChannel",
+     "bench/main"
+    ]
+   ],
+   "urls": [
+    "http://127.0.0.1:8080/dart\\?case=B08"
+   ],
+   "flows": [
+    {
+     "function": "onTapScreen",
+     "read": "invokeMethod",
+     "sink": "dart_http"
+    }
+   ]
+  },
+  "java": {
+   "handler_classes": 17,
+   "handler_source": true,
+   "handler_net": false,
+   "handler_log": true,
+   "j_flows": []
+  }
+ },
+ "B09": {
+  "dart": {
+   "package": "b09_hidden_java",
+   "dart_recovered": true,
+   "dart_instr": 267,
+   "channels": [
+    [
+     "MethodChannel",
+     "bench/main"
+    ]
+   ],
+   "urls": [],
+   "flows": [
+    {
+     "function": "onTapScreen",
+     "read": "invokeMethod",
+     "sink": "channel_to_java"
+    }
+   ]
+  },
+  "java": {
+   "handler_classes": 17,
+   "handler_source": true,
+   "handler_net": true,
+   "handler_log": true,
+   "j_flows": [
+    {
+     "method": "LC/a;->c",
+     "sink": "network"
+    }
+   ]
+  }
+ },
+ "N01": {
+  "dart": {
+   "package": "n01_display_only",
+   "dart_recovered": true,
+   "dart_instr": 268,
+   "channels": [
+    [
+     "MethodChannel",
+     "bench/main"
+    ]
+   ],
+   "urls": [],
+   "flows": []
+  },
+  "java": {
+   "handler_classes": 17,
+   "handler_source": true,
+   "handler_net": false,
+   "handler_log": true,
+   "j_flows": []
+  }
+ },
+ "N02": {
+  "dart": {
+   "package": "n02_constant_send",
+   "dart_recovered": true,
+   "dart_instr": 255,
+   "channels": [
+    [
+     "MethodChannel",
+     "bench/main"
+    ]
+   ],
+   "urls": [],
+   "flows": []
+  },
+  "java": {
+   "handler_classes": 17,
+   "handler_source": true,
+   "handler_net": true,
+   "handler_log": true,
+   "j_flows": [
+    {
+     "method": "LC/a;->c",
+     "sink": "network"
+    }
+   ]
+  }
+ }
+}
