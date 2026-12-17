@@ -4,6 +4,16 @@ Code and result tables for the MS thesis *Combining Static and Dynamic Analysis 
 
 Flutter apps keep their logic in Dart, compiled into `libapp.so`, and reach Android APIs through platform channels. The tool in this repository reads both sides of an app statically (Blutter for the Dart snapshot, androguard for the Java code) and observes the running app with a Frida gadget that hooks the channels, the network and the log. A fixed rule combines the two results.
 
+## Running the tool on one app
+
+`flutterleak/flutterleak.py` runs the whole tool on one APK with one command (Windows PowerShell with adb, plus Ubuntu under WSL for Blutter and patching):
+
+```
+py flutterleak\flutterleak.py path\to\app.apk --serial <adb-serial>
+```
+
+It runs the static half, builds the Frida-instrumented copy, runs it on the phone, applies the combination rule and prints a verdict (LEAK, LEAK SUSPECTED or NO LEAK FOUND) with the evidence from each half. It calls the same scripts that produced the thesis results. See `flutterleak/README.txt`.
+
 ## Repository layout
 
 | Folder | Contents |
@@ -13,6 +23,7 @@ Flutter apps keep their logic in Dart, compiled into `libapp.so`, and reach Andr
 | `static_analysis/` | `static_flutter.py` (static component), Blutter batch script, files for running GlassWing without its macOS-only part |
 | `dynamic_frida/` | Frida hook scripts and `patch_apks.py`, which adds the Frida gadget to an APK |
 | `experiment3_realworld/` | Runner and results for the 10 real apps of Experiment 3 |
+| `flutterleak/` | The one-command tool that runs both halves and the combination on one APK |
 
 ## Requirements
 
